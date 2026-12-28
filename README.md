@@ -1,10 +1,12 @@
+<p align="right"><strong>日本語</strong>　·　<a href="https://github.com/oouchi1234567890/kyoko-pedometer-EN">English</a></p>
+
 <h1 align="center"><img src="docs/readme/cover.png" width="100%" alt="京子せんせいの歩数計　毎日の一歩を、安心とともに。"></h1>
 
 <p align="center"><strong>このアプリには広告が一切ありません。<br>安心してお使いください。</strong></p>
 
 <p align="center">
   <a href="https://github.com/oouchi1234567890/kyoko-pedometer/releases/download/v0.1.1/Kyoko-0.1.1-debug.apk"><img src="docs/readme/download-apk.png" width="320" alt="Android版のAPKをダウンロード（検証版0.1.1・約35 MB）"></a><br>
-  閲覧権限のあるGitHubアカウントが必要です。<br>
+  Android 13以降に対応した動作確認用のAPKです。<br>
   <a href="#install">スマホへのインストール方法</a>　·　<a href="https://github.com/oouchi1234567890/kyoko-pedometer/releases/tag/v0.1.1">リリース情報</a>
 </p>
 
@@ -45,7 +47,7 @@ Android 13以降のスマホで使えます。以下のAPKは動作確認用の�
 方法1〜3では、**開発者向けオプションもUSBデバッグも不要**です。
 
 1. **このスマホで直接ダウンロードする（おすすめ）**<br>
-   Chromeなどのブラウザで、このリポジトリを閲覧できるGitHubアカウントにログインします。**[検証版0.1.1のAPKをダウンロード（約35 MB）](https://github.com/oouchi1234567890/kyoko-pedometer/releases/download/v0.1.1/Kyoko-0.1.1-debug.apk)** をタップして保存します。
+   Chromeなどのブラウザでこのページを開き、**[検証版0.1.1のAPKをダウンロード（約35 MB）](https://github.com/oouchi1234567890/kyoko-pedometer/releases/download/v0.1.1/Kyoko-0.1.1-debug.apk)** をタップして保存します。
 2. **WindowsパソコンからUSBでコピーする**<br>
    パソコンで上のリンクからAPKを保存します。スマホのロックを解除し、データ転送対応のUSBケーブルでつなぎます。スマホのUSB通知で「ファイル転送」を選び、パソコンのエクスプローラーでスマホの内部ストレージを開き、APKを `Download` フォルダにコピーします。[USB転送の手順](https://support.google.com/android/answer/9064445?hl=ja)
 3. **別のAndroidスマホからQuick Shareで送る**<br>
