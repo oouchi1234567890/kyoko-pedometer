@@ -6,6 +6,8 @@
 
 Android 13以降の歩数センサー搭載スマートフォンで使えます。すべての機能が無料で、アカウント登録もインターネット接続もいりません。
 
+[スマホへのインストール方法を見る](#install)
+
 ## <img src="docs/readme/icons/footprints.svg" width="30" height="30" align="absmiddle" alt=""> 今日の歩数と、これまでの記録
 
 <sub>画像を選ぶと拡大できます。検証版0.1.0をエミュレーターで撮影しました。歩数と目標は表示例です。</sub>
@@ -25,6 +27,56 @@ Android 13以降の歩数センサー搭載スマートフォンで使えます�
 - **1日の目標** は初期設定で3,000歩です。500歩から50,000歩まで、500歩ずつ変更できます。
 - **文字の大きさ** は「標準」「大」「特大」の3段階。色やレイアウトとは別に選べます。
 - **着せ替え** は8色と4つのレイアウトを組み合わせた32通り。最初は「若葉」と「スタンダード」です。
+
+<a name="install"></a>
+
+## <img src="docs/readme/icons/download.svg" width="30" height="30" align="absmiddle" alt=""> スマホにインストールする
+
+Android 13以降のスマホと、アプリのインストール用ファイル（APK）を用意します。検証版0.1.1のファイル名は `Kyoko-0.1.1-debug.apk` です。このリポジトリにはAPKを掲載していないため、開発者から直接受け取ってください。
+
+> **すでにお使いの方へ**　まず「設定」→「データ管理」→「記録をバックアップ」で歩数を保存してください。旧版は削除せず、新しいAPKを開いて「更新」を選びます。更新できない場合も、記録を守るためアプリを残したまま開発者にご相談ください。
+
+### APKはどこにありますか？
+
+方法1〜3では、**開発者向けオプションもUSBデバッグも不要**です。
+
+1. **このスマホに届いている場合**<br>
+   受け取ったAPKを保存し、「ファイル」または「Files」で「ダウンロード」を開きます。
+2. **Windowsパソコンにある場合**<br>
+   スマホのロックを解除し、データ転送対応のUSBケーブルでつなぎます。スマホのUSB通知で「ファイル転送」を選び、パソコンのエクスプローラーでスマホの内部ストレージを開き、APKを `Download` フォルダにコピーします。[USB転送の手順](https://support.google.com/android/answer/9064445?hl=ja)
+3. **別のAndroidスマホにある場合**<br>
+   2台を近づけ、受け取る側で [Quick Share](https://support.google.com/android/answer/9286773?hl=ja) の「受信」を開きます。送る側の「ファイル」でAPKを選び、「共有」→「Quick Share」から相手の端末を選びます。受け取る側で送信元を確認して承認します。
+
+### スマホでの仕上げ（方法1〜3共通）
+
+1. スマホで「ダウンロード」または受信完了の通知を開き、`Kyoko-0.1.1-debug.apk` をタップします。
+2. 許可を求められたら、提供元を確認して「設定」を開き、APKを開いたアプリについてのみ「この提供元のアプリを許可」をオンにして戻ります。
+3. **「京子せんせいの歩数計」** と表示されていることを確認し、「インストール」または「更新」を押します。
+4. 今回オンにした許可は、スマホの「設定」で「不明なアプリのインストール」を検索し、同じアプリを選んでオフに戻します。[Googleの設定例](https://support.google.com/pixelphone/answer/7391672?hl=ja)
+
+<details>
+<summary><strong>方法4　WindowsからADBで直接インストールする（開発・検証用）</strong></summary>
+
+[Android SDK Platform-Tools](https://developer.android.com/tools/releases/platform-tools?hl=ja) のWindows版を展開し、`adb.exe` と同じフォルダにAPKを置きます。
+
+1. スマホの「開発者向けオプション」で「USBデバッグ」をオンにします。項目が見つからない場合、多くの機種では「設定」→「デバイス情報」で「ビルド番号」を7回タップすると表示されます。[機種別の設定例](https://developer.android.com/studio/debug/dev-options?hl=ja)
+2. 対象のスマホだけをUSBで接続し、`adb.exe` のあるフォルダでPowerShellを開きます。
+
+```powershell
+.\adb.exe devices
+```
+
+スマホで接続先が自分のパソコンであることを確認し、USBデバッグを許可します。`unauthorized` の場合は許可後にもう一度実行します。対象が1台だけで、状態が `device` になったら次を実行します。
+
+```powershell
+.\adb.exe install -r ".\Kyoko-0.1.1-debug.apk"
+```
+
+スマホに確認画面が出たらアプリ名を確認して「インストール」を押します。`Success` と表示されたら完了です。[`-r` は既存のデータを残して更新する指定](https://developer.android.com/tools/adb?hl=ja)です。作業後は今回オンにしたUSBデバッグをオフに戻します。
+
+Xiaomi・POCOでインストールがキャンセルされる場合は、端末の確認画面を見て、「USB経由でインストール」という設定があれば確認します。方法2のファイル転送でもインストールできます。
+
+</details>
 
 ## <img src="docs/readme/icons/circle-play.svg" width="30" height="30" align="absmiddle" alt=""> 計測を始める
 
