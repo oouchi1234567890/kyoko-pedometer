@@ -1,12 +1,16 @@
 <h1 align="center"><img src="docs/readme/cover.png" width="100%" alt="京子せんせいの歩数計　毎日の一歩を、安心とともに。"></h1>
 
-<p align="center"><strong>このアプリには広告が一切ありません。安心してお使いください。</strong></p>
+<p align="center"><strong>このアプリには広告が一切ありません。<br>安心してお使いください。</strong></p>
+
+<p align="center">
+  <a href="https://github.com/oouchi1234567890/kyoko-pedometer/releases/download/v0.1.1/Kyoko-0.1.1-debug.apk"><img src="docs/readme/download-apk.png" width="320" alt="Android版のAPKをダウンロード（検証版0.1.1・約35 MB）"></a><br>
+  閲覧権限のあるGitHubアカウントが必要です。<br>
+  <a href="#install">スマホへのインストール方法</a>　·　<a href="https://github.com/oouchi1234567890/kyoko-pedometer/releases/tag/v0.1.1">リリース情報</a>
+</p>
 
 母が歩数を確かめようとして、うっかり広告を押してしまうことがありました。散歩から帰ってきたら、今日の歩数がひと目でわかるように。そんな思いから、**京子せんせいの歩数計**を作りました。
 
-Android 13以降の歩数センサー搭載スマートフォンで使えます。すべての機能が無料で、アカウント登録もインターネット接続もいりません。
-
-[スマホへのインストール方法を見る](#install)
+Android 13以降の歩数センサー搭載スマートフォンで使えます。機能はすべて無料です。インストール後はアプリへのアカウント登録もインターネット接続もいりません。
 
 ## <img src="docs/readme/icons/footprints.svg" width="30" height="30" align="absmiddle" alt=""> 今日の歩数と、これまでの記録
 
@@ -32,24 +36,26 @@ Android 13以降の歩数センサー搭載スマートフォンで使えます�
 
 ## <img src="docs/readme/icons/download.svg" width="30" height="30" align="absmiddle" alt=""> スマホにインストールする
 
-Android 13以降のスマホと、アプリのインストール用ファイル（APK）を用意します。検証版0.1.1のファイル名は `Kyoko-0.1.1-debug.apk` です。このリポジトリにはAPKを掲載していないため、開発者から直接受け取ってください。
+Android 13以降のスマホで使えます。以下のAPKは動作確認用のデバッグ版です。
 
 > **すでにお使いの方へ**　まず「設定」→「データ管理」→「記録をバックアップ」で歩数を保存してください。旧版は削除せず、新しいAPKを開いて「更新」を選びます。更新できない場合も、記録を守るためアプリを残したまま開発者にご相談ください。
 
-### APKはどこにありますか？
+### APKをスマホに保存する
 
 方法1〜3では、**開発者向けオプションもUSBデバッグも不要**です。
 
-1. **このスマホに届いている場合**<br>
-   受け取ったAPKを保存し、「ファイル」または「Files」で「ダウンロード」を開きます。
-2. **Windowsパソコンにある場合**<br>
-   スマホのロックを解除し、データ転送対応のUSBケーブルでつなぎます。スマホのUSB通知で「ファイル転送」を選び、パソコンのエクスプローラーでスマホの内部ストレージを開き、APKを `Download` フォルダにコピーします。[USB転送の手順](https://support.google.com/android/answer/9064445?hl=ja)
-3. **別のAndroidスマホにある場合**<br>
+1. **このスマホで直接ダウンロードする（おすすめ）**<br>
+   Chromeなどのブラウザで、このリポジトリを閲覧できるGitHubアカウントにログインします。**[検証版0.1.1のAPKをダウンロード（約35 MB）](https://github.com/oouchi1234567890/kyoko-pedometer/releases/download/v0.1.1/Kyoko-0.1.1-debug.apk)** をタップして保存します。
+2. **WindowsパソコンからUSBでコピーする**<br>
+   パソコンで上のリンクからAPKを保存します。スマホのロックを解除し、データ転送対応のUSBケーブルでつなぎます。スマホのUSB通知で「ファイル転送」を選び、パソコンのエクスプローラーでスマホの内部ストレージを開き、APKを `Download` フォルダにコピーします。[USB転送の手順](https://support.google.com/android/answer/9064445?hl=ja)
+3. **別のAndroidスマホからQuick Shareで送る**<br>
    2台を近づけ、受け取る側で [Quick Share](https://support.google.com/android/answer/9286773?hl=ja) の「受信」を開きます。送る側の「ファイル」でAPKを選び、「共有」→「Quick Share」から相手の端末を選びます。受け取る側で送信元を確認して承認します。
+
+**ダウンロードが始まらないとき**　同じブラウザで[検証版0.1.1のリリースページ](https://github.com/oouchi1234567890/kyoko-pedometer/releases/tag/v0.1.1)を開き、**Assets** から `Kyoko-0.1.1-debug.apk` を選びます。「404」と表示されたら、ログイン中のアカウントとこのリポジトリの閲覧権限を確認してください。
 
 ### スマホでの仕上げ（方法1〜3共通）
 
-1. スマホで「ダウンロード」または受信完了の通知を開き、`Kyoko-0.1.1-debug.apk` をタップします。
+1. 「ファイル」や「Files」の「ダウンロード」、または受信完了の通知を開き、`Kyoko-0.1.1-debug.apk` をタップします。
 2. 許可を求められたら、提供元を確認して「設定」を開き、APKを開いたアプリについてのみ「この提供元のアプリを許可」をオンにして戻ります。
 3. **「京子せんせいの歩数計」** と表示されていることを確認し、「インストール」または「更新」を押します。
 4. 今回オンにした許可は、スマホの「設定」で「不明なアプリのインストール」を検索し、同じアプリを選んでオフに戻します。[Googleの設定例](https://support.google.com/pixelphone/answer/7391672?hl=ja)
